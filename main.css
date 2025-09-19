@@ -10,6 +10,8 @@
     --heading-color: #0B0F19;
     --text-color: #565973;
     --text-color600: #9397AD;
+    --text-color700: #565973;
+    --background-color100: #F3F6FF;
 
 }
 
@@ -19,7 +21,14 @@ html {
 
 body {
     font-family: "Montserrat", sans-serif;
+    line-height: 1.5;
 
+
+}
+
+img {
+    max-width: 100%;
+    height: auto;
 
 }
 
@@ -36,14 +45,95 @@ body {
     width: 100%;
     height: 87px;
     display: flex;
-    align-items: center;
     justify-content: space-between;
+    align-items: center;
+
+}
+
+#header-contact {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+
+
+}
+
+#sign-btn {
+    background-color: #6366F1;
+    padding: 10px 30px;
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color:#FFFF;
+    text-decoration: none;
+    
+}
+
+#sign-btn:hover {
+   background-color: #a5a6ea;
+    
+}
+
+
+
+/* Code from W3S toggle design, also a little help from chatPGT with the styling and positioning */
+
+#toggle {
+    position: relative;
+    display: inline-block;
+    width: 65px;
+    height: 34px;
+}
+
+
+#toggle input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+#slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #aea6b9;
+    transition: .4s;
+    border-radius: 34px;
+}
+
+#slider:before {
+    position: absolute;
+    content: "";
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background-color: rgb(253, 253, 253);
+    transition: .4s;
+    border-radius: 50%;
+}
+
+input:checked+#slider {
+    background-color: #2b1c3e;
+}
+
+
+input:checked+#slider:before {
+    transform: translateX(33px);
 }
 
 #hero-section {
     max-width: 1296px;
+    width: 100%;
     margin-left: auto;
     margin-right: auto;
+
 
 }
 
@@ -211,7 +301,7 @@ body {
     align-items: center;
     gap: 3rem;
     padding: 3rem;
-   
+
 
 }
 
@@ -239,7 +329,11 @@ body {
     margin-right: auto;
     margin-top: 5%;
     margin-bottom: 5%;
-  
+
+}
+
+#features li {
+    list-style: none;
 }
 
 #features h3 {
@@ -249,14 +343,14 @@ body {
 #features-wrapper1 {
     display: flex;
     flex-direction: row;
-    
+
 
 }
 
 #features-wrapper2 {
     display: flex;
     flex-direction: row-reverse;
-    
+
 }
 
 #features-text1 {
@@ -267,9 +361,9 @@ body {
 
 
 #features-text2 {
-   display: flex;
-   flex-direction: column;
-   gap: 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
 
 }
 
@@ -277,7 +371,7 @@ body {
     display: flex;
     flex-direction: row;
     gap: 3rem;
-   
+
 }
 
 .features-btn {
@@ -291,9 +385,9 @@ body {
 }
 
 .features-btn:hover {
-    cursor:pointer;
-    background-color:#a5a6ea;
-    
+    cursor: pointer;
+    background-color: #a5a6ea;
+
 }
 
 /* Subscribe section */
@@ -322,6 +416,64 @@ body {
     align-items: stretch;
 }
 
+#testimonials {
+    background-color: var(--background-color100);
+    
+}
+
+#testimonials-content {
+    max-width: 1296px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+   
+}
+
+
+#testimonials-content .H1 {
+    flex: 0 0 350px;         
+    text-align: left;
+
+}
+
+#cards {
+    margin: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+
+}
+.card {
+
+    background-color: #FFFF;
+    display: flex;
+    flex-direction: column;
+    align-items:flex-start;
+    gap:20px;
+    padding:50px;
+    border-radius: 3px;
+    flex: 0 0 400px;
+    position: relative;
+
+}
+
+.card p {
+    font-size: 18px;
+    color: var(--text-color700);
+}
+
+#quotes {
+    position:absolute;
+    top: -30px;
+    left: 20px;
+}
+
 #subscribe-btn {
     background-color: #6366F1;
     padding: 15px 25px;
@@ -335,8 +487,8 @@ body {
 }
 
 #subscribe-btn:hover {
-     background-color:#a5a6ea;
-     border: 1px solid black;
+    background-color: #a5a6ea;
+    border: 1px solid black;
 
 }
 
@@ -364,4 +516,11 @@ footer p {
 }
 
 
-/*  */
+
+ 
+
+
+
+
+
+

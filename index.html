@@ -14,11 +14,21 @@
         <!-- Hero section -->
         <section id="hero-section">
             <header>
-                <!-- Header med logo och sign-in knapp -->
+                <!-- Header logo, darkmode toggle, sign-in -->
                 <div id="header-wrapper">
 
                     <img src="logos/solid.svg" alt="SIlicon logo">
-                    <a href="#"><img src="images/signin-btn.svg" alt=""></a>
+
+                    <div id="header-contact">
+                        <label id="toggle">
+                            <input type="checkbox" id="darkmode-toggle">
+                            <span id="slider"></span>
+
+                        </label>
+
+                        <a id="sign-btn" href="#"> <img src="images/sign-btn.svg" alt=""><span>Sign in / up</span></a>
+
+                    </div>
                 </div>
             </header>
 
@@ -26,18 +36,22 @@
                 <div id="hero-left">
 
                     <h1 class="hero-title"> Manage All Your Money in One App</h1>
-                    <p class="hero-subtitle">We offer you a new generation of the mobile banking.
-                        Save, spend & manage money in your pocket. </p>
+                        <p class="hero-subtitle">We offer you a new generation of the mobile banking.
+                            Save, spend & manage money in your pocket. </p>
 
-                    <div id="hero-logos">
-                        <img src="/images/appstore.svg" alt="App store logo">
-                        <img src="/images/googleplay.svg" alt="Google play logo">
-                        <!-- google play, apple loggorna här inne i samma div -->
-                    </div>
+                        
+                
+                            <div id="hero-logos">
+                            <a href="#"> <img src="/images/appstore.svg" alt="App store logo"></a>
+                            <a href="#"> <img src="/images/googleplay.svg" alt="Google play logo"></a>
+                            
+                        </div>
                 </div>
 
-                <div id="hero-right"><img src="images/iphones.svg" alt="App on iPhone">
+                <div id="hero-right"><img id="hero-image" src="images/iphones.svg" alt="App on iPhone">
                 </div>
+    
+                
             </div>
         </section>
     </section>
@@ -56,6 +70,7 @@
     </div>
 
     <section id="second-page">
+
         <div id="appfeatures-image">
             <img src="images/iphone-2.svg" alt="App on iPhone">
         </div>
@@ -167,44 +182,44 @@
         </div>
     </section>
 
-    <!-- Features AVVAKTA VG-->
+    <!-- Features-->
 
     <section id="features">
 
         <div id="features-wrapper1">
-            <div id="features-text1" >
-            <h3 class="H2">Make your money transfer simple and clear</h3>
+            <div id="features-text1">
+                <h3 class="H2">Make your money transfer simple and clear</h3>
 
-            <ul>
-                <li>✔️ Banking transactions are free for you</li>
-                <li>✔️ No monthly cash commission</li>
-                <li>✔️ Manage payments and transactions online</li>
-           </ul>
+                <ul>
+                    <li class="M">✔️ Banking transactions are free for you</li>
+                    <li class="M">✔️ No monthly cash commission</li>
+                    <li class="M">✔️ Manage payments and transactions online</li>
+                </ul>
 
-            <button class ="features-btn">Learn more ➜</button>
+                <button class="features-btn">Learn more ➜</button>
             </div>
 
             <div id="features-img1">
-            <img src="images/app-features1.svg" alt="View of app">
+                <img src="images/app-features1.svg" alt="View of app">
             </div>
         </div>
 
         <div id="features-wrapper2">
-            <div id="features-text2" >
+            <div id="features-text2">
                 <h3 class="H2">Receive payment from international bank details</h3>
 
-               <div id="features-icons">
-                <img src="images/features-icon1.svg" alt="">
+                <div id="features-icons">
+                    <img src="images/features-icon1.svg" alt="">
 
-                <p class="M">Manage your payments online. Mollis congue egestas egestas fermentum fames.</p>
+                    <p class="M">Manage your payments online. Mollis congue egestas egestas fermentum fames.</p>
 
-                <img src="images/features-icon3.svg" alt="">
+                    <img src="images/features-icon3.svg" alt="">
 
-                <p class="M">A elementur and imperdiet enim, pretium etiam facilisi aenean quam mauris.</p>
+                    <p class="M">A elementur and imperdiet enim, pretium etiam facilisi aenean quam mauris.</p>
 
                 </div>
 
-                <button class ="features-btn">Learn more ➜</button>
+                <button class="features-btn">Learn more ➜</button>
 
             </div>
 
@@ -212,11 +227,47 @@
                 <img src="images/appfeatures2.svg" alt="View of app">
             </div>
 
-           
+
         </div>
 
-       
 
+
+    </section>
+
+    <!-- Testimonials section -->
+
+    <section id="testimonials">
+
+        <div id="testimonials-content">
+
+           
+                <h3 class="H1">Clients are Loving Our App</h3>
+            
+
+            <div id="cards">
+
+            <div class="card">
+                <img id="quotes" src="images/quotes.svg" alt="">
+                <img src="images/rating.svg" alt="raiting 5 stars"> <p>Sit pretium aliquam tempor, orci dolor sed maecenas rutrum sagittis. Laoreet posuere rhoncus, egestas lacus, egestas justo aliquam vel. Nisi vitae lectus hac hendrerit. Montes justo turpis sit amet.</p>
+
+                <img src="images/author1.svg" alt="Author">
+
+                </div>
+
+            <div class="card">
+                <img id="quotes" src="images/quotes.svg" alt="">
+                <img src="images/rating4.svg" alt="raiting 4 stars">
+                <p>Nunc senectus leo vel venenatis accumsan vestibulum sollicitudin amet porttitor. Nisl bibendum nulla tincidunt eu enim ornare dictumst sit amet. Dictum pretium dolor tincidunt egestas eget nunc.</p>
+
+                <img src="images/author2.svg" alt="Author">
+
+
+                                </div>
+
+
+            </div>
+
+        </div>
     </section>
 
     <!-- Subscribe section -->
