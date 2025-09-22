@@ -67,14 +67,14 @@ img {
     align-items: center;
     justify-content: center;
     gap: 10px;
-    color:#FFFF;
+    color: #FFFF;
     text-decoration: none;
-    
+
 }
 
 #sign-btn:hover {
-   background-color: #a5a6ea;
-    
+    background-color: #a5a6ea;
+
 }
 
 
@@ -416,9 +416,11 @@ input:checked+#slider:before {
     align-items: stretch;
 }
 
+/* Testimonials */
+
 #testimonials {
     background-color: var(--background-color100);
-    
+
 }
 
 #testimonials-content {
@@ -431,12 +433,12 @@ input:checked+#slider:before {
     align-items: center;
     justify-content: center;
     gap: 50px;
-   
+
 }
 
 
 #testimonials-content .H1 {
-    flex: 0 0 350px;         
+    flex: 0 0 350px;
     text-align: left;
 
 }
@@ -449,14 +451,15 @@ input:checked+#slider:before {
     gap: 100px;
 
 }
+
 .card {
 
     background-color: #FFFF;
     display: flex;
     flex-direction: column;
-    align-items:flex-start;
-    gap:20px;
-    padding:50px;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 50px;
     border-radius: 3px;
     flex: 0 0 400px;
     position: relative;
@@ -469,10 +472,138 @@ input:checked+#slider:before {
 }
 
 #quotes {
-    position:absolute;
+    position: absolute;
     top: -30px;
     left: 20px;
 }
+
+/* FAQ-section */
+
+#FAQ {
+    max-width: 1296px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+
+}
+
+#FAQ-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+
+}
+
+#contact-boxes {
+    display: flex;
+    flex-direction: row;
+    gap: 5rem;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+}
+
+#contact-boxes p {
+    font-size: 15px;
+}
+
+#contact-box1,
+#contact-box2 {
+    border: 1px solid rgba(192, 154, 154, 0.318);
+    border-radius: 4px;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 15px;
+    min-width: 250px;
+}
+
+#contact-box1 a,
+#contact-box2 a {
+    text-decoration: none;
+}
+
+#contact-box1 a {
+    color: blue;
+    font-size: 15px;
+}
+
+#contact-box2 a {
+    color: rgb(51, 120, 26);
+    font-size: 15px;
+}
+
+/* Accordion */
+
+#accordion-container {
+    
+    display: flex;
+    gap: 1rem;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin: 5rem;
+    padding: 2rem;
+    min-width: 50%;
+
+}
+
+.accordion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+     cursor: pointer;
+    padding: 18px;
+    width: 100%;
+    text-align: left;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    font-weight: 600;
+
+}
+
+.accordion:hover{
+    background-color: #e2e2ee;
+}
+
+
+.accordion::after {
+
+    content: "\25BC";
+    padding: 10px;
+    border-radius: 50px;
+    text-align: center;
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+    background-color: #cbcbd7;
+
+}
+
+
+.accordion.active::after {
+    content: "\25B2";
+    background-color: #6262e0;
+}
+
+
+.answer {
+    padding: 0 18px;
+    background-color: white;
+    display: none;
+    overflow: hidden;
+
+}
+
+
+
+
 
 #subscribe-btn {
     background-color: #6366F1;
@@ -514,13 +645,3 @@ footer p {
     text-align: center;
     color: var(--text-color600);
 }
-
-
-
- 
-
-
-
-
-
-
