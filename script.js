@@ -18,3 +18,16 @@ for (i = 0; i < accordion.length; i++) {
     }
   });
 } 
+
+
+//Darkmode 
+
+const darkmodeToggle = document.getElementById("darkmode-toggle");
+
+darkmodeToggle.addEventListener("click" , function() {
+    document.body.classList.toggle("darkmode");
+});
+
+
+
+
