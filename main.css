@@ -10,6 +10,25 @@
     --heading-color: #0B0F19;
     --text-color: #565973;
     --text-color600: #9397AD;
+<<<<<<< Updated upstream
+=======
+    --text-color700: #565973;
+    --background-color: #ffffff;
+    --alt-background-color: #F3F6FF;
+
+}
+
+/* Darkmode */
+
+.darkmode {
+    
+    --heading-color: #dae4ef;
+    --text-color: #ffffff;
+    --text-color600: #e9ebf4;
+    --text-color700: #d7d7da;
+    --background-color: #151517;
+    --alt-background-color: #1e232ef8;
+>>>>>>> Stashed changes
 
 }
 
@@ -38,6 +57,100 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
+<<<<<<< Updated upstream
+=======
+    align-items: center;
+
+}
+
+#header-contact {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+
+
+}
+
+#silicon-logo {
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+#silicon-logo span {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+#sign-btn {
+    background-color: #6366F1;
+    padding: 10px 30px;
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: #FFFF;
+    text-decoration: none;
+
+}
+
+#sign-btn:hover {
+    background-color: #a5a6ea;
+
+}
+
+
+
+#toggle {
+    position: relative;
+    display: inline-block;
+    width: 65px;
+    height: 34px;
+}
+
+
+#toggle input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+#slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #aea6b9;
+    transition: .4s;
+    border-radius: 34px;
+}
+
+#slider:before {
+    position: absolute;
+    content: "";
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background-color: rgb(253, 253, 253);
+    transition: .4s;
+    border-radius: 50%;
+}
+
+input:checked+#slider {
+    background-color: #2b1c3e;
+}
+
+
+input:checked+#slider:before {
+    transform: translateX(33px);
+>>>>>>> Stashed changes
 }
 
 #hero-section {
@@ -49,14 +162,14 @@ body {
 
 .hero-title {
     font-size: 56px;
-    color: #0B0F19;
+    color: var(--text-color);
     font-weight: 500;
 }
 
 .hero-subtitle {
 
     font-size: 18px;
-    color: #565973;
+    color:  var(--text-color);
 }
 
 #hero-logos {
@@ -95,6 +208,25 @@ body {
     margin-top: 2rem;
     margin-bottom: 3rem;
 
+<<<<<<< Updated upstream
+=======
+.logo {
+    padding: 2rem;
+    border: 0.2px solid rgba(0, 0, 0, 0.13);
+    border-radius: 5px;
+    background-color: var(--background-color);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    height: auto;
+    max-width: 150px;
+ 
+}
+
+.logo img {
+    max-width: 100%;
+    height: auto;
+  
+}
+>>>>>>> Stashed changes
 
 }
 
@@ -322,6 +454,230 @@ body {
     align-items: stretch;
 }
 
+<<<<<<< Updated upstream
+=======
+/* Testimonials */
+
+#testimonials {
+    background-color: var(--alt-background-color);
+
+}
+
+#testimonials-content {
+    max-width: 1296px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+
+}
+
+
+#testimonials-content .H1 {
+    flex: 0 0 350px;
+    text-align: left;
+
+}
+
+#cards {
+    margin: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+
+}
+
+.card {
+
+    background-color: var(--background-color);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 50px;
+    border-radius: 3px;
+    flex: 0 0 400px;
+    position: relative;
+
+}
+
+.card p {
+    font-size: 18px;
+    color: var(--text-color700);
+}
+
+.authors {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    color: var(--text-color);
+  
+}
+
+
+#quotes {
+    position: absolute;
+    top: -30px;
+    left: 20px;
+}
+
+/* FAQ-section */
+
+
+#FAQ{
+
+    background-color: var(--background-color100);
+    max-width: 1296px;
+    gap: 2rem;
+    margin-top: 4rem;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+        display: grid;
+        grid-template-columns: 40% 60%;
+        grid-template-areas: "text accordion"
+                             "cards accordion"
+                             ". accordion";
+     
+    } 
+
+    #FAQ-text {
+        grid-area: text;
+    }
+
+    #FAQ-text .M {
+        margin-top: 10%;
+    }
+
+    #contact-boxes {
+        grid-area: cards;
+        margin-left: 20%;
+      
+    }
+
+    #accordion-container {
+        grid-area: accordion;
+    }
+
+ 
+
+
+#contact-boxes {
+    display: flex;
+    flex-direction: row;
+    gap: 5rem;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+}
+
+#contact-boxes p {
+    font-size: 15px;
+    color: var(--text-color);
+}
+
+#contact-box1,
+#contact-box2 {
+    border: 1px solid rgba(192, 154, 154, 0.318);
+    border-radius: 4px;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 15px;
+    min-width: 250px;
+}
+
+#contact-box1 a,
+#contact-box2 a {
+    text-decoration: none;
+}
+
+#contact-box1 a {
+    color: blue;
+    font-size: 15px;
+}
+
+#contact-box2 a {
+    color: rgb(51, 120, 26);
+    font-size: 15px;
+}
+
+/* Accordion */
+
+#accordion-container {
+    
+    display: flex;
+    gap: 1rem;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin: 5rem;
+    padding: 2rem;
+    min-width: 50%;
+
+}
+
+.accordion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+     cursor: pointer;
+    padding: 18px;
+    width: 100%;
+    text-align: left;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    font-weight: 600;
+    color: var(--text-color);
+
+}
+
+.accordion:hover{
+    background-color: var(--alt-background-color);
+}
+
+
+.accordion::after {
+
+    content: "\25BC";
+    padding: 10px;
+    border-radius: 50px;
+    text-align: center;
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+    background-color: var(--alt-background-color);
+
+}
+
+
+.accordion.active::after {
+    content: "\25B2";
+    background-color: #6262e0;
+}
+
+
+.answer {
+    padding: 0 18px;
+    background-color: var(--alt-background-color);
+    display: none;
+    overflow: hidden;
+    color: var(--text-color);
+
+}
+
+
+
+
+
+>>>>>>> Stashed changes
 #subscribe-btn {
     background-color: #6366F1;
     padding: 15px 25px;
@@ -338,6 +694,10 @@ body {
      background-color:#a5a6ea;
      border: 1px solid black;
 
+}
+
+#subscribe-tablet {
+    display: none; 
 }
 
 input {
@@ -364,4 +724,178 @@ footer p {
 }
 
 
+<<<<<<< Updated upstream
 /*  */
+=======
+
+/* Tablet */
+@media (max-width: 769px) {
+
+/* Hero section */
+
+    #header-wrapper {
+        margin: 1rem;
+    }
+
+    #sign-btn span {
+        display: none;
+    }
+    
+    #sign-btn{
+        margin-right: 30px;
+    }
+
+
+
+    #hero-content {
+        margin-left: 10%;
+        margin-right: 10%;
+        margin-top: 5%;
+        padding: 1rem 3rem;
+        grid-template-columns: 20% 30% 50%;
+        grid-template-rows: auto;
+        display: grid;
+        grid-template-areas:
+        "title title title"
+        "subtitle img img"
+        "logos img img"
+        "logos img img";
+        gap: 2rem;
+    }
+
+    .hero-title {
+        grid-area: title;
+        font-size: 2rem;
+        text-align: center;
+        max-width: 80%;
+    }
+
+    .hero-subtitle {
+        grid-area: subtitle;
+        font-size: 1rem;
+        text-align: left;
+    }
+
+    #hero-logos {
+         grid-area: logos;
+         text-align: center;
+    }
+
+    #hero-right {
+         grid-area: img;
+         
+    }
+
+    /* App features section */
+   
+    #logos {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 50px;
+        margin: 3rem;
+    }
+
+    .logo:nth-child(n+5) {
+    display: none;
+  }
+
+    .logo {
+        width: 80%;   
+        padding: 2rem;
+    }
+
+    #second-page {
+        margin: 3rem;
+    }
+
+    #appfeatures-text {
+        text-align:center;
+    }
+
+
+    #appfeatures-image{
+        display: none;
+
+    }
+
+    #testimonials {
+        display: none;
+    }
+
+    #features {
+        display: none;
+    }
+
+    /* FAQ section */
+
+    #FAQ {
+       display: flex;
+       flex-direction: column;
+    }
+
+    #FAQ-text {
+        max-width: 60%;
+        text-align: center;
+        margin-left: 20%;
+       margin-right: 20%;
+       order: 1;
+    }
+  
+    #accordion-container {
+        margin: 0 0.5rem;
+        order: 2;
+    }
+
+    #contact-boxes {
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       order: 3;
+       margin-bottom: 10%;
+
+    }
+
+    /* Subscribe section */
+
+    #subscribe-section {
+       max-width: 80%;
+       padding:0;
+    }
+
+    #subscribe-section .H4 {
+        font-size: 1rem;
+    }
+
+     #subscribe-section #section-1{
+        max-width: 50%;
+        gap: 10px;
+        display: flex;
+        align-items: center;
+        padding: 1rem;
+     }
+    
+     #subscribe-section #section-2{
+        max-width: 50%;
+        margin: 1rem;
+     }
+
+     #subscribe-desktop {
+        display: none;
+     }
+
+     #subscribe-tablet {
+        display: block;
+      
+     }
+
+
+
+     /* Mobil */
+@media (max-width: 390px) {
+
+}
+
+
+}
+>>>>>>> Stashed changes
